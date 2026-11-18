@@ -1,4 +1,4 @@
 {
-  "summary": "Book Codex index and Chapters 1-2 for photon-platform/nelson.",
-  "updatedAt": "2026-11-18T15:58:01.110503676Z"
+  "summary": "Fix .. collection:: directive in nelson/docsrc/hypertext/index.rst and add :type: chapter metadata on Nelson chapters.",
+  "updatedAt": "2026-11-18T17:44:47.506255583Z"
 }

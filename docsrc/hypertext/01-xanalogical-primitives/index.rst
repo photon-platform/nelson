@@ -1,7 +1,10 @@
 :layout: book
+:type: chapter
 :order: 1
+:title: I. Xanalogical Primitives
 :nav_title: I. Xanalogical Primitives
 :breadcrumb_title: I. Xanalogical Primitives
+:excerpt: Six structural primitives—visible two-way links, transclusion, zippered/transpointing windows, tumbler span coordinates, stretchtext, and ZigZag—that separate xanalogical hypermedia from one-way web pages.
 
 .. _nelson-primitives:
 
