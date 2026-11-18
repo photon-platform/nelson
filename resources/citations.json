@@ -1,0 +1,33 @@
+{
+  "citations": [
+    {
+      "id": "nelson-1965",
+      "author": "Theodor H. Nelson",
+      "year": "1965",
+      "title": "Complex Information Processing: A File Structure for the Complex, the Changing and the Indeterminate",
+      "venue": "Proceedings of the ACM 20th National Conference, 84–100"
+    },
+    {
+      "id": "nelson-1974",
+      "author": "Theodor H. Nelson",
+      "year": "1974",
+      "title": "Computer Lib / Dream Machines",
+      "venue": "Self-published (2nd ed. Microsoft Press, 1987)"
+    },
+    {
+      "id": "nelson-1981",
+      "author": "Theodor H. Nelson",
+      "year": "1981",
+      "title": "Literary Machines",
+      "venue": "Mindful Press",
+      "repository": "photon-platform/nelson"
+    },
+    {
+      "id": "nelson-1999",
+      "author": "Theodor H. Nelson",
+      "year": "1999",
+      "title": "Xanalogical Structure, Needed Now More than Ever",
+      "venue": "ACM Computing Surveys, 31(4es), Article 33"
+    }
+  ]
+}

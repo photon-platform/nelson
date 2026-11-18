@@ -1,0 +1,29 @@
+{
+  "terms": [
+    {
+      "id": "hypertext",
+      "term": "Hypertext",
+      "definition": "Coined by Theodor Holm Nelson in 1965 for non-sequential writing that branches and allows choices to the reader."
+    },
+    {
+      "id": "transclusion",
+      "term": "Transclusion",
+      "definition": "Virtual inclusion of a passage or media span by reference from its authoritative home with intact provenance."
+    },
+    {
+      "id": "xanalogical-link",
+      "term": "Two-Way (Xanalogical) Link",
+      "definition": "Bidirectional standoff connection between content spans visible from both source and target."
+    },
+    {
+      "id": "zzstructure",
+      "term": "zzstructure (ZigZag)",
+      "definition": "Non-hierarchical multidimensional cellular graph where cells link orthogonally along arbitrary named axes."
+    },
+    {
+      "id": "intertwingularity",
+      "term": "Intertwingularity",
+      "definition": "Nelson's principle (1974) that cross-connections among human knowledge resist neat single-hierarchy partitioning."
+    }
+  ]
+}

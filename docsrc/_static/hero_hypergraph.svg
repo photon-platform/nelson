@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="xanadu-title xanadu-desc">
+  <title id="xanadu-title">Theodor Holm Nelson — Xanalogical Hypergraph, Transclusion &amp; Two-Way Links</title>
+  <desc id="xanadu-desc">Diagram showing parallel transpointing tracks, visible bidirectional links, transcluded spans, and orthogonal ZigZag dimensions.</desc>
+  <style>
+    .svg-bg { fill: #faf8f4; }
+    .pane { fill: #ffffff; stroke: #cbd5e0; stroke-width: 1.5; }
+    .span-a { fill: #ebf8ff; stroke: #2b6cb0; stroke-width: 1.8; }
+    .span-b { fill: #faf5ff; stroke: #6b46c1; stroke-width: 1.8; }
+    .bridge { fill: rgba(43, 108, 176, 0.14); stroke: #2b6cb0; stroke-width: 1.8; }
+    .bi-link { stroke: #d69e2e; stroke-width: 2.2; fill: none; }
+    .txt-h { fill: #1a202c; font-family: system-ui, -apple-system, sans-serif; font-weight: 700; }
+    .txt-b { fill: #4a5568; font-family: system-ui, -apple-system, sans-serif; }
+    .txt-mono { fill: #2b6cb0; font-family: ui-monospace, SFMono-Regular, monospace; font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .svg-bg { fill: #11141a; }
+      .pane { fill: #1a202c; stroke: #2d3748; }
+      .span-a { fill: #1a365d; stroke: #63b3ed; }
+      .span-b { fill: #241c38; stroke: #b794f4; }
+      .bridge { fill: rgba(99, 179, 237, 0.18); stroke: #63b3ed; }
+      .bi-link { stroke: #ecc94b; }
+      .txt-h { fill: #f7fafc; }
+      .txt-b { fill: #a0aec0; }
+      .txt-mono { fill: #90cdf4; }
+    }
+  </style>
+  <rect class="svg-bg" x="0" y="0" width="960" height="420" rx="12" />
+  <text class="txt-mono" x="480" y="34" text-anchor="middle" font-size="12">THEODOR HOLM NELSON • HYPERTEXT (1965) • XANADU • TRANSCLUSION • ZZSTRUCTURE</text>
+
+  <!-- Left Canonical Document -->
+  <rect class="pane" x="60" y="64" width="250" height="296" rx="8" />
+  <text class="txt-h" x="80" y="94" font-size="15">Canonical Source A</text>
+  <text class="txt-mono" x="80" y="114" font-size="11">euclid • Prop. I.47</text>
+  <rect class="span-a" x="78" y="134" width="214" height="58" rx="5" />
+  <text class="txt-b" x="90" y="158" font-size="12">Authoritative Span [S1]</text>
+  <text class="txt-mono" x="90" y="178" font-size="11">Origin Provenance Intact</text>
+  <rect class="span-b" x="78" y="220" width="214" height="58" rx="5" />
+  <text class="txt-b" x="90" y="244" font-size="12">Statement Anchor [S2]</text>
+  <text class="txt-mono" x="90" y="264" font-size="11">Incoming Backlinks: 3</text>
+
+  <!-- Transpointing Visual Bridge -->
+  <polygon class="bridge" points="292,134 388,154 388,212 292,192" />
+
+  <!-- Center Treatise / Transclusion -->
+  <rect class="pane" x="370" y="64" width="250" height="296" rx="8" />
+  <text class="txt-h" x="390" y="94" font-size="15">Parallel Codex B</text>
+  <text class="txt-mono" x="390" y="114" font-size="11">Live Transclusion Window</text>
+  <rect class="span-a" x="388" y="154" width="214" height="58" rx="5" />
+  <text class="txt-b" x="400" y="178" font-size="12">Transcluded Span [S1]</text>
+  <text class="txt-mono" x="400" y="198" font-size="11">Zero Copy-Paste Drift</text>
+  <rect class="span-b" x="388" y="242" width="214" height="58" rx="5" />
+  <text class="txt-b" x="400" y="266" font-size="12">Commentary Track</text>
+  <text class="txt-mono" x="400" y="286" font-size="11">Aligned Zippered Strap</text>
+
+  <!-- Right Orthogonal Hypergraph (zzstructure) -->
+  <rect class="pane" x="670" y="64" width="230" height="296" rx="8" />
+  <text class="txt-h" x="690" y="94" font-size="15">Orthogonal Hypergraph</text>
+  <text class="txt-mono" x="690" y="114" font-size="11">zzstructure • Multi-Axis</text>
+  <circle cx="735" cy="180" r="16" class="span-a" />
+  <circle cx="825" cy="180" r="16" class="span-a" />
+  <circle cx="735" cy="265" r="16" class="span-b" />
+  <circle cx="825" cy="265" r="16" class="span-b" />
+  <path class="bi-link" d="M 751 180 L 809 180" />
+  <path class="bi-link" d="M 735 196 L 735 249" />
+  <path class="bi-link" d="M 825 196 L 825 249" />
+  <path class="bi-link" d="M 751 265 L 809 265" />
+  <text class="txt-b" x="785" y="315" text-anchor="middle" font-size="12">d.deductive × d.chronological</text>
+
+  <!-- Bidirectional Link Arc -->
+  <path class="bi-link" d="M 292 249 C 335 330, 355 330, 388 271" stroke-dasharray="5 3" />
+  <text class="txt-mono" x="480" y="396" text-anchor="middle" font-size="12">TWO-WAY INTERSPHINX VISION: EVERY TARGET KNOWS WHO CITES, PROVES, OR EXTENDS IT</text>
+</svg>

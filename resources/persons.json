@@ -1,0 +1,25 @@
+{
+  "persons": [
+    {
+      "id": "nelson",
+      "name": "Theodor Holm Nelson",
+      "dates": "1937–",
+      "role": "Philosopher, Filmmaker & Pioneer of Hypertext",
+      "work": "Project Xanadu, Computer Lib / Dream Machines (1974), Literary Machines (1981), ZigZag"
+    },
+    {
+      "id": "engelbart",
+      "name": "Douglas C. Engelbart",
+      "dates": "1925–2013",
+      "role": "Founder of SRI ARC & Pioneer of Augmenting Human Intellect",
+      "work": "Lifelong friend and architectural counterpart (NLS/AUGMENT & OHS)"
+    },
+    {
+      "id": "bush",
+      "name": "Vannevar Bush",
+      "dates": "1890–1974",
+      "role": "Author of 'As We May Think' (1945)",
+      "work": "Memex associative trails honored by both Nelson and Engelbart"
+    }
+  ]
+}
