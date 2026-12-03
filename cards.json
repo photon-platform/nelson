@@ -1,0 +1,444 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "photon-platform",
+    "org_name": "PHOTON",
+    "repo": "nelson",
+    "repo_name": "nelson",
+    "title": "Theodor Holm Nelson",
+    "base_url": "https://photon-platform.github.io/nelson",
+    "github_url": "https://github.com/photon-platform/nelson",
+    "emblem": "https://photon-platform.github.io/nelson/_static/logo.png"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://photon-platform.github.io/nelson/about/",
+      "kicker": "PHOTON • nelson",
+      "description": "Theodor Holm Nelson • Hypertext, Hypergraphs, Transclusion & Project Xanadu • semantic digital archive",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "About"
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://photon-platform.github.io/nelson/bibliography/",
+      "kicker": "PHOTON • nelson",
+      "description": "Searchable record-based bibliography of primary treatises, monographs, and references cited across this archive.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography"
+      ]
+    },
+    "bibliography/nelson-1965": {
+      "id": "bibliography/nelson-1965",
+      "docname": "bibliography/nelson-1965",
+      "type": "reference",
+      "title": "A File Structure for the Complex, the Changing and the Indeterminate",
+      "url": "https://photon-platform.github.io/nelson/bibliography/nelson-1965.html",
+      "kicker": "PHOTON • nelson",
+      "description": "Theodor H. Nelson, “Complex Information Processing: A File Structure for the Complex, the Changing and the Indeterminate”, Proceedings of the ACM 20th National Conference, pp. 84–100 (1965).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "A File Structure for the Complex, the Changing and the Indeterminate",
+      "facets": {
+        "year": "1965",
+        "year_sort": 1965,
+        "year_display": "1965"
+      },
+      "bib": {
+        "citation_key": "nelson_1965"
+      },
+      "labels": [
+        "cite-nelson-1965"
+      ]
+    },
+    "bibliography/nelson-1974": {
+      "id": "bibliography/nelson-1974",
+      "docname": "bibliography/nelson-1974",
+      "type": "reference",
+      "title": "Computer Lib / Dream Machines",
+      "url": "https://photon-platform.github.io/nelson/bibliography/nelson-1974.html",
+      "kicker": "PHOTON • nelson",
+      "description": "Theodor H. Nelson, Computer Lib / Dream Machines (1974; 2nd ed. Microsoft Press, 1987).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "Computer Lib / Dream Machines",
+      "facets": {
+        "author": "Theodor H. Nelson",
+        "year": "1974",
+        "year_sort": 1974,
+        "year_display": "1974",
+        "edition_year": "1987"
+      },
+      "bib": {
+        "citation_key": "nelson_1974"
+      },
+      "labels": [
+        "cite-nelson-1974"
+      ]
+    },
+    "bibliography/nelson-1981": {
+      "id": "bibliography/nelson-1981",
+      "docname": "bibliography/nelson-1981",
+      "type": "reference",
+      "title": "Literary Machines",
+      "url": "https://photon-platform.github.io/nelson/bibliography/nelson-1981.html",
+      "kicker": "PHOTON • nelson",
+      "description": "Theodor H. Nelson, Literary Machines, Mindful Press (1981; rev. 1987, 1993).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "Literary Machines",
+      "facets": {
+        "author": "Theodor H. Nelson",
+        "year": "1981",
+        "year_sort": 1981,
+        "year_display": "1981",
+        "edition_year": "1993"
+      },
+      "bib": {
+        "citation_key": "nelson_1981"
+      },
+      "labels": [
+        "cite-nelson-1981"
+      ]
+    },
+    "bibliography/nelson-1999": {
+      "id": "bibliography/nelson-1999",
+      "docname": "bibliography/nelson-1999",
+      "type": "reference",
+      "title": "Xanalogical Structure, Needed Now More than Ever",
+      "url": "https://photon-platform.github.io/nelson/bibliography/nelson-1999.html",
+      "kicker": "PHOTON • nelson",
+      "description": "Theodor H. Nelson, “Xanalogical Structure, Needed Now More than Ever: Parallel Documents, Deep Links to Content, Deep Versioning, and Deep Re-Use”, ACM Computing Surveys, 31(4es), Article 33 (1999).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "Xanalogical Structure, Needed Now More than Ever",
+      "facets": {
+        "year": "1999",
+        "year_sort": 1999,
+        "year_display": "1999"
+      },
+      "bib": {
+        "citation_key": "nelson_1999"
+      },
+      "labels": [
+        "cite-nelson-1999"
+      ]
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://photon-platform.github.io/nelson/changelog.html",
+      "kicker": "PHOTON • nelson",
+      "description": "Initialize photon_platform.nelson (codex archetype): Theodor Holm Nelson • Hypertext, Hypergraphs, Transclusion & Project Xanadu • semantic digital archive.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "changelog"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "article",
+      "title": "Connect",
+      "url": "https://photon-platform.github.io/nelson/connect.html",
+      "kicker": "PHOTON • nelson",
+      "description": "Join the discussion, report issues, or contribute via GitHub:",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "Connect"
+    },
+    "demos/demo": {
+      "id": "demos/demo",
+      "docname": "demos/demo",
+      "type": "article",
+      "title": "Demo",
+      "url": "https://photon-platform.github.io/nelson/demos/demo.html",
+      "kicker": "PHOTON • nelson",
+      "description_source": "empty",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "Demo"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "Demos",
+      "url": "https://photon-platform.github.io/nelson/demos/",
+      "kicker": "PHOTON • nelson",
+      "description": "Executable demonstration scripts in demos/:",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "Demos"
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "article",
+      "title": "Glossary",
+      "url": "https://photon-platform.github.io/nelson/glossary.html",
+      "kicker": "PHOTON • nelson",
+      "description": "Coined by Theodor Holm Nelson in 1965 for non-sequential writing that branches and allows choices to the reader on an interactive screen.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "Glossary"
+    },
+    "hypertext/01-xanalogical-primitives/index": {
+      "id": "hypertext/01-xanalogical-primitives/index",
+      "docname": "hypertext/01-xanalogical-primitives/index",
+      "type": "chapter",
+      "title": "I. Xanalogical Primitives",
+      "url": "https://photon-platform.github.io/nelson/hypertext/01-xanalogical-primitives/",
+      "kicker": "PHOTON • nelson",
+      "description": "Six structural primitives—visible two-way links, transclusion, zippered/transpointing windows, tumbler span coordinates, stretchtext, and ZigZag—that separate xanalogical hypermedia from one-way web pages.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "I. Xanalogical Primitives",
+      "labels": [
+        "nelson-primitives"
+      ]
+    },
+    "hypertext/02-intersphinx-hypergraph/index": {
+      "id": "hypertext/02-intersphinx-hypergraph/index",
+      "docname": "hypertext/02-intersphinx-hypergraph/index",
+      "type": "chapter",
+      "title": "II. The InterSphinx Hypergraph Lab",
+      "url": "https://photon-platform.github.io/nelson/hypertext/02-intersphinx-hypergraph/",
+      "kicker": "PHOTON • nelson",
+      "description": "Architectural study uniting Engelbart’s hierarchical statement trees and Nelson’s bidirectional hypergraphs across multi-repository InterSphinx archives.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "II. The InterSphinx Hypergraph Lab",
+      "labels": [
+        "nelson-intersphinx-lab"
+      ]
+    },
+    "hypertext/index": {
+      "id": "hypertext/index",
+      "docname": "hypertext/index",
+      "type": "book",
+      "title": "Hypertext & Xanalogical Structure",
+      "url": "https://photon-platform.github.io/nelson/hypertext/",
+      "subtitle": "From Zippered Lists (1965) & Literary Machines (1981) to the InterSphinx Hypergraph",
+      "kicker": "PHOTON • nelson",
+      "description": "Decomposing Theodor Holm Nelson’s six xanalogical hypergraph primitives—visible two-way links, transclusion, parallel straps, tumbler spans, stretchtext, and ZigZag—and mapping them to cross-repository InterSphinx archives.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image": "https://photon-platform.github.io/nelson/_static/hero_hypergraph.svg",
+      "image_alt": "Xanalogical Hypergraph",
+      "facets": {
+        "author": "Theodor Holm Nelson"
+      },
+      "labels": [
+        "hypertext-index"
+      ]
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Theodor Holm Nelson",
+      "url": "https://photon-platform.github.io/nelson/",
+      "kicker": "PHOTON • nelson",
+      "description": "“Everything is deeply intertwingled. In an important sense there are no ‘subjects’ at all; there is only all knowledge, since the cross-connections among the myriad topics of this world simply cannot be divided up neatly.” — Theodor Holm…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image": "https://photon-platform.github.io/nelson/_static/hero_hypergraph.svg",
+      "image_alt": "Theodor Holm Nelson Xanalogical Hypergraph & Two-Way Links"
+    },
+    "log/26.322-000000/index": {
+      "id": "log/26.322-000000/index",
+      "docname": "log/26.322-000000/index",
+      "type": "log",
+      "title": "Initialize nelson (codex)",
+      "url": "https://photon-platform.github.io/nelson/log/26.322-000000/",
+      "kicker": "PHOTON • nelson",
+      "description": "Initialized photon_platform.nelson (codex archetype) via clerk init: Theodor Holm Nelson • Hypertext, Hypergraphs, Transclusion & Project Xanadu • semantic digital archive.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "Initialize nelson (codex)",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.322-000000",
+        "tags": [
+          "init",
+          "codex"
+        ],
+        "categories": [
+          "initialization"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://photon-platform.github.io/nelson/log/",
+      "kicker": "PHOTON • nelson",
+      "description": "Chronological development and research log for photon_platform.nelson.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "Log"
+    },
+    "modules/api/src/photon_platform/nelson/__main__/index": {
+      "id": "modules/api/src/photon_platform/nelson/__main__/index",
+      "docname": "modules/api/src/photon_platform/nelson/__main__/index",
+      "type": "article",
+      "title": "src.photon_platform.nelson.__main__",
+      "url": "https://photon-platform.github.io/nelson/modules/api/src/photon_platform/nelson/__main__/",
+      "kicker": "PHOTON • nelson",
+      "description": "Module execution entry point for python -m photon_platform.nelson.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "src.photon_platform.nelson.__main__"
+    },
+    "modules/api/src/photon_platform/nelson/app/index": {
+      "id": "modules/api/src/photon_platform/nelson/app/index",
+      "docname": "modules/api/src/photon_platform/nelson/app/index",
+      "type": "article",
+      "title": "src.photon_platform.nelson.app",
+      "url": "https://photon-platform.github.io/nelson/modules/api/src/photon_platform/nelson/app/",
+      "kicker": "PHOTON • nelson",
+      "description": "Command-line interface for photon_platform.nelson.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "src.photon_platform.nelson.app"
+    },
+    "modules/api/src/photon_platform/nelson/catalog/index": {
+      "id": "modules/api/src/photon_platform/nelson/catalog/index",
+      "docname": "modules/api/src/photon_platform/nelson/catalog/index",
+      "type": "article",
+      "title": "src.photon_platform.nelson.catalog",
+      "url": "https://photon-platform.github.io/nelson/modules/api/src/photon_platform/nelson/catalog/",
+      "kicker": "PHOTON • nelson",
+      "description": "Catalog of Theodor Holm Nelson’s works and xanalogical hypergraph primitives.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "src.photon_platform.nelson.catalog"
+    },
+    "modules/api/src/photon_platform/nelson/index": {
+      "id": "modules/api/src/photon_platform/nelson/index",
+      "docname": "modules/api/src/photon_platform/nelson/index",
+      "type": "article",
+      "title": "src.photon_platform.nelson",
+      "url": "https://photon-platform.github.io/nelson/modules/api/src/photon_platform/nelson/",
+      "kicker": "PHOTON • nelson",
+      "description": "Public package interface for photon_platform.nelson.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "src.photon_platform.nelson"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://photon-platform.github.io/nelson/modules/",
+      "kicker": "PHOTON • nelson",
+      "description": "API summary for photon_platform.nelson:",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "Modules"
+    },
+    "people/index": {
+      "id": "people/index",
+      "docname": "people/index",
+      "type": "article",
+      "title": "People",
+      "url": "https://photon-platform.github.io/nelson/people/",
+      "kicker": "PHOTON • nelson",
+      "description": "Pioneers and counterparts of Project Xanadu, hypertext, and augmentation.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "People",
+      "labels": [
+        "persons"
+      ]
+    },
+    "people/nelson": {
+      "id": "people/nelson",
+      "docname": "people/nelson",
+      "type": "person",
+      "title": "Theodor Holm Nelson",
+      "url": "https://photon-platform.github.io/nelson/people/nelson.html",
+      "kicker": "PHOTON • nelson",
+      "description": "Creator of Project Xanadu and ZigZag (zzstructure); author of Computer Lib / Dream Machines (1974) and Literary Machines (1981); coiner of hypertext, hypermedia, transclusion, and intertwingularity.",
+      "description_source": "summary",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "Theodor Holm Nelson",
+      "facets": {
+        "death_label": "b. 1937",
+        "lifespan": "b. 1937",
+        "era": "Hypertext & Augmentation",
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "person-nelson"
+      ]
+    },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://photon-platform.github.io/nelson/sources/",
+      "kicker": "PHOTON • nelson",
+      "description": "Hypertext & Xanalogical Structure is compiled from Public Domain critical witnesses into a structured Digital Scriptorium Book Codex, preserving canonical section identifiers and faithful primary-source text.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
+    "todos/index": {
+      "id": "todos/index",
+      "docname": "todos/index",
+      "type": "article",
+      "title": "Todos",
+      "url": "https://photon-platform.github.io/nelson/todos/",
+      "kicker": "PHOTON • nelson",
+      "description_source": "empty",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "Todos"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "article",
+      "title": "Usage",
+      "url": "https://photon-platform.github.io/nelson/usage/",
+      "kicker": "PHOTON • nelson",
+      "description": "Run the nelson command-line interface or verify the repository locally with uv on Python 3.13:",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "Usage"
+    }
+  },
+  "labels": {
+    "bibliography": "bibliography/index",
+    "cite-nelson-1965": "bibliography/nelson-1965",
+    "cite-nelson-1974": "bibliography/nelson-1974",
+    "cite-nelson-1981": "bibliography/nelson-1981",
+    "cite-nelson-1999": "bibliography/nelson-1999",
+    "nelson-primitives": "hypertext/01-xanalogical-primitives/index",
+    "nelson-intersphinx-lab": "hypertext/02-intersphinx-hypergraph/index",
+    "hypertext-index": "hypertext/index",
+    "persons": "people/index",
+    "person-nelson": "people/nelson",
+    "sources": "sources/index"
+  }
+}

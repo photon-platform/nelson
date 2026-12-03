@@ -1,0 +1,135 @@
+src.photon_platform.nelson
+==========================
+
+.. py:module:: src.photon_platform.nelson
+
+.. autoapi-nested-parse::
+
+   Public package interface for ``photon_platform.nelson``.
+
+
+
+Submodules
+----------
+
+.. toctree::
+   :maxdepth: 1
+
+   /modules/api/src/photon_platform/nelson/__main__/index
+   /modules/api/src/photon_platform/nelson/app/index
+   /modules/api/src/photon_platform/nelson/catalog/index
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.photon_platform.nelson.__version__
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.photon_platform.nelson.HypergraphPrimitive
+   src.photon_platform.nelson.NelsonWork
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.photon_platform.nelson.main
+   src.photon_platform.nelson.run
+   src.photon_platform.nelson.get_hypergraph_primitives
+   src.photon_platform.nelson.get_nelson_works
+
+
+Package Contents
+----------------
+
+.. py:function:: main() -> None
+
+   Console-script entry point.
+
+
+.. py:function:: run(argv: collections.abc.Sequence[str] | None = None) -> int
+
+   Execute the ``nelson`` command-line workflow.
+
+   :param argv: Optional sequence of CLI arguments (defaults to empty list when ``None``).
+
+   :returns: Exit code (``0`` on success).
+
+
+.. py:class:: HypergraphPrimitive
+
+   Architectural specification of a Nelsonian hypertext / hypergraph primitive.
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: source_locus
+      :type:  str
+
+
+   .. py:attribute:: mechanism
+      :type:  str
+
+
+   .. py:attribute:: intersphinx_challenge
+      :type:  str
+
+
+.. py:class:: NelsonWork
+
+   Metadata descriptor for a foundational work by Theodor Holm Nelson.
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: year
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: venue
+      :type:  str
+
+
+   .. py:attribute:: key_contributions
+      :type:  str
+
+
+.. py:function:: get_hypergraph_primitives() -> tuple[HypergraphPrimitive, ...]
+
+   Return the catalog of Nelsonian hypertext and hypergraph primitives.
+
+   :returns: Immutable tuple of :class:`HypergraphPrimitive` specifications.
+
+
+.. py:function:: get_nelson_works() -> tuple[NelsonWork, ...]
+
+   Return the canonical catalog of Theodor Holm Nelson's works.
+
+   :returns: Immutable tuple of :class:`NelsonWork` records.
+
+
+.. py:data:: __version__
+   :value: '0.1.0'
+
+

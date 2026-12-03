@@ -1,0 +1,96 @@
+src.photon_platform.nelson.catalog
+==================================
+
+.. py:module:: src.photon_platform.nelson.catalog
+
+.. autoapi-nested-parse::
+
+   Catalog of Theodor Holm Nelson's works and xanalogical hypergraph primitives.
+
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.photon_platform.nelson.catalog.NelsonWork
+   src.photon_platform.nelson.catalog.HypergraphPrimitive
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.photon_platform.nelson.catalog.get_nelson_works
+   src.photon_platform.nelson.catalog.get_hypergraph_primitives
+
+
+Module Contents
+---------------
+
+.. py:class:: NelsonWork
+
+   Metadata descriptor for a foundational work by Theodor Holm Nelson.
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: year
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: venue
+      :type:  str
+
+
+   .. py:attribute:: key_contributions
+      :type:  str
+
+
+.. py:class:: HypergraphPrimitive
+
+   Architectural specification of a Nelsonian hypertext / hypergraph primitive.
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: source_locus
+      :type:  str
+
+
+   .. py:attribute:: mechanism
+      :type:  str
+
+
+   .. py:attribute:: intersphinx_challenge
+      :type:  str
+
+
+.. py:function:: get_nelson_works() -> tuple[NelsonWork, ...]
+
+   Return the canonical catalog of Theodor Holm Nelson's works.
+
+   :returns: Immutable tuple of :class:`NelsonWork` records.
+
+
+.. py:function:: get_hypergraph_primitives() -> tuple[HypergraphPrimitive, ...]
+
+   Return the catalog of Nelsonian hypertext and hypergraph primitives.
+
+   :returns: Immutable tuple of :class:`HypergraphPrimitive` specifications.
+
+
