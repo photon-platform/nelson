@@ -2,6 +2,6 @@
   "edition": "hypertext",
   "title": "Hypertext \u0026 Xanalogical Structure",
   "author": "Theodor Holm Nelson",
-  "tracks": ["en", "source", "notes"],
+  "tracks": ["text", "summary"],
   "sections": []
 }

@@ -5,6 +5,7 @@
 :nav_title: II. The InterSphinx Hypergraph Lab
 :breadcrumb_title: II. The InterSphinx Hypergraph Lab
 :excerpt: Architectural study uniting Engelbart's hierarchical statement trees and Nelson's bidirectional hypergraphs across multi-repository InterSphinx archives.
+:tracks: Text: index | Summary: summary
 
 .. _nelson-intersphinx-lab:
 
