@@ -5,6 +5,7 @@
 :nav_title: Hypertext & Xanalogical Structure
 :breadcrumb_title: Hypertext & Xanalogical Structure
 :layout: book
+:tracks: Text: index | Summary: summary
 :book_title: Hypertext & Xanalogical Structure
 :book_subtitle: From Zippered Lists (1965) & Literary Machines (1981) to the InterSphinx Hypergraph
 :author: Theodor Holm Nelson

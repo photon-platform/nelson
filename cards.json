@@ -208,6 +208,21 @@
         "nelson-primitives"
       ]
     },
+    "hypertext/01-xanalogical-primitives/summary": {
+      "id": "hypertext/01-xanalogical-primitives/summary",
+      "docname": "hypertext/01-xanalogical-primitives/summary",
+      "type": "summary",
+      "title": "I. Xanalogical Primitives — Summary & Topic Breakdown",
+      "url": "https://photon-platform.github.io/nelson/hypertext/01-xanalogical-primitives/summary.html",
+      "kicker": "PHOTON • nelson",
+      "description": "Chapter I isolates the six foundational mechanisms that distinguish Theodor Holm Nelson’s xanalogical hypermedia from both static print documents and the one-way World Wide Web. Together, these six primitives address a single root…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "I. Xanalogical Primitives — Summary & Topic Breakdown",
+      "labels": [
+        "nelson-primitives-summary"
+      ]
+    },
     "hypertext/02-intersphinx-hypergraph/index": {
       "id": "hypertext/02-intersphinx-hypergraph/index",
       "docname": "hypertext/02-intersphinx-hypergraph/index",
@@ -221,6 +236,21 @@
       "image_alt": "II. The InterSphinx Hypergraph Lab",
       "labels": [
         "nelson-intersphinx-lab"
+      ]
+    },
+    "hypertext/02-intersphinx-hypergraph/summary": {
+      "id": "hypertext/02-intersphinx-hypergraph/summary",
+      "docname": "hypertext/02-intersphinx-hypergraph/summary",
+      "type": "summary",
+      "title": "II. The InterSphinx Hypergraph Lab — Summary & Topic Breakdown",
+      "url": "https://photon-platform.github.io/nelson/hypertext/02-intersphinx-hypergraph/summary.html",
+      "kicker": "PHOTON • nelson",
+      "description": "Chapter II moves from historical theory to active engineering across more than fifty PHOTON, GEOMETOR, and phi ARCHITECT repositories. Sphinx’s intersphinx protocol (objects.inv) already enables deterministic outbound links between…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image_alt": "II. The InterSphinx Hypergraph Lab — Summary & Topic Breakdown",
+      "labels": [
+        "nelson-intersphinx-hypergraph-summary"
       ]
     },
     "hypertext/index": {
@@ -241,6 +271,22 @@
       },
       "labels": [
         "hypertext-index"
+      ]
+    },
+    "hypertext/summary": {
+      "id": "hypertext/summary",
+      "docname": "hypertext/summary",
+      "type": "summary",
+      "title": "Hypertext & Xanalogical Structure — Summary & Topic Map",
+      "url": "https://photon-platform.github.io/nelson/hypertext/summary.html",
+      "kicker": "PHOTON • nelson",
+      "description": "Hypertext & Xanalogical Structure distills five decades of architectural thought by Theodor Holm Nelson—from his 1965 ACM paper coining Hypertext (nelson_1965) through Computer Lib / Dream Machines, Literary Machines, Xanalogical…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/nelson/_static/logo.png",
+      "image": "https://photon-platform.github.io/nelson/_static/hero_hypergraph.svg",
+      "image_alt": "Xanalogical Hypergraph",
+      "labels": [
+        "hypertext-summary"
       ]
     },
     "index": {
@@ -435,8 +481,11 @@
     "cite-nelson-1981": "bibliography/nelson-1981",
     "cite-nelson-1999": "bibliography/nelson-1999",
     "nelson-primitives": "hypertext/01-xanalogical-primitives/index",
+    "nelson-primitives-summary": "hypertext/01-xanalogical-primitives/summary",
     "nelson-intersphinx-lab": "hypertext/02-intersphinx-hypergraph/index",
+    "nelson-intersphinx-hypergraph-summary": "hypertext/02-intersphinx-hypergraph/summary",
     "hypertext-index": "hypertext/index",
+    "hypertext-summary": "hypertext/summary",
     "persons": "people/index",
     "person-nelson": "people/nelson",
     "sources": "sources/index"
